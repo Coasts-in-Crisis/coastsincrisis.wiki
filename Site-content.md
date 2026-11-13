@@ -15,6 +15,4 @@ The website's bespoke main navigation features an attempt to disrupt the percept
 - Creative Resistance
 - Predictable Precarity
 
-The site also includes a list of related projects and bibliographic resources consulted through its creation. 
-
-You can learn more about the creation and development of this project in [this project review published by archipelagos journal](https://archipelagosjournal.org/issue07/rogers-etal-coasts.html)
+The site also includes a list of related projects and bibliographic resources consulted through its creation.
